@@ -1,0 +1,36 @@
+# Esclusioni valide per TUTTI i path definiti sotto
+global_exclusion:
+  - ".git"
+  - "__pycache__"
+  - ".DS_Store"
+  - "node_modules"
+  - "*.tmp"
+  - "*.log"
+  - ".*"
+  - "*.ini"
+  
+path_to_backup:
+  # 1. Note Spese -> Finisce in Desktop/Note spese
+  - path: "~/Desktop/Note spese"
+    destination: "Desktop"  # <--- RAGGRUPPAMENTO
+    extensions: [".pdf", ".png", ".jpeg"]
+    exclude: ["secrets.py"]
+
+  # 2. Grafici -> Finisce in Desktop/graficiRisorse
+  - path: "~/Desktop/graficiRisorse"
+    destination: "Desktop"  # <--- RAGGRUPPAMENTO
+    extensions: [] 
+
+  # 3. File Python -> Finisce in Desktop/filepy
+  - path: "~/Desktop/File/python-3.13.5-embed-amd64_1/filepy"
+    destination: "Desktop"  # <--- RAGGRUPPAMENTO
+
+  # 4. Progetti -> Finisce in Desktop/Progetti
+  - path: "~/Desktop/Progetti"
+    exclude: ["*.h", "*.cpp", "usr", "GitLab",  "*script/repository*", 
+              "*gitRepo*", "*backup_clp*"]
+    destination: "Desktop"  # <--- RAGGRUPPAMENTO
+
+  - path: "~/Desktop/File/python-3.13.5-embed-amd64_1/filepy"
+    destination: "Desktop/File/python-3.13.5-embed-amd64_1/filepy"  # <--- RAGGRUPPAMENTO
+  
